@@ -1,0 +1,17 @@
+SEGMENT 1 — Intro (~14s)
+Meet ScamSense — the on-device A I that spots scams before you do. Paste any suspicious text, email, or chat message, and it tells you whether it is a scam — and exactly why. Everything runs on your device. No account, no uploads, nothing ever leaves your phone.
+
+SEGMENT 2 — Scam analysis (~22s)
+Here is the most common scam in the Philippines — a fake G Cash message saying your account will be suspended. One click, and ScamSense scores it one hundred out of one hundred — a scam. It found eight warning signs: a fake G Cash domain, a suspicious dot X Y Z ending, fake urgency, and a request for your password and O T P.
+
+SEGMENT 3 — Explanations and agent trace (~20s)
+Every warning sign comes with a plain-language explanation, and the dangerous words are highlighted right in your message. The agent shows its work, step by step — links, language, known scam patterns, verdict.
+
+SEGMENT 4 — It does not flag everything (~20s)
+And it does not just flag everything. A real G Cash receipt scores zero. A real bank safety warning scores zero too — because ScamSense understands when a message is warning you not to share your O T P, instead of asking for it.
+
+SEGMENT 5 — Quiz and guide (~22s)
+There is also a quiz — ten real-style messages, some scams, some legit. Can you spot them all? And a guide to the six tricks scammers use on students, from fake urgency to the fee-to-claim trap.
+
+SEGMENT 6 — Close (~12s)
+ScamSense — built for GenHacks twenty twenty-six, in the A I, Agentic Systems, Cybersecurity and Dev Tools track. Paste a message. Know before you tap.

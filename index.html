@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScamSense — the on-device AI that spots scams before you do</title>
+<meta name="description" content="Paste any suspicious message and ScamSense's on-device AI agent checks its links, language and patterns — and explains every warning sign. No account, no uploads, nothing leaves your device.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="logo">🛡️ ScamSense</div>
+    <h1>The AI that spots scams <em>before</em> you do.</h1>
+    <p class="lede">Paste a suspicious text, email or chat message. ScamSense's on-device AI agent inspects its links, reads its language, and matches it against known scam patterns — then shows you exactly why it is dangerous. Built for students in the Philippines, where GCash, delivery-fee and fake-job scams hit every day.</p>
+    <p class="badges"><span>🔒 100% on-device</span><span>📵 No account</span><span>🚫 Nothing uploaded</span><span>⚡ Instant</span></p>
+  </div>
+</header>
+
+<main>
+  <nav class="tabs" role="tablist">
+    <button data-tab="analyze" class="active">🔍 Analyze a message</button>
+    <button data-tab="quiz">🎯 Scam quiz</button>
+    <button data-tab="learn">📚 Learn the tricks</button>
+  </nav>
+
+  <section id="pane-analyze" class="tabpane active">
+    <div class="card">
+      <label for="msgInput"><b>Paste the suspicious message</b> <span class="hint">— a text, email, chat or job offer (Ctrl+Enter to analyze)</span></label>
+      <textarea id="msgInput" rows="5" placeholder="e.g. GCash: Your account will be SUSPENDED within 24 hours. Verify now at gcash-secure.xyz/login…"></textarea>
+      <div class="row">
+        <button id="analyzeBtn" class="btn primary">Analyze message</button>
+        <button id="clearBtn" class="btn">Clear</button>
+      </div>
+      <div class="samples">
+        <span class="samples-label">Try a sample:</span>
+        <div id="sampleRow" class="sample-row"></div>
+      </div>
+    </div>
+
+    <div id="result" class="card result" hidden></div>
+
+    <div class="card">
+      <h2>Your recent analyses <span class="hint">(stored only on this device)</span></h2>
+      <ul id="historyList" class="history"></ul>
+    </div>
+  </section>
+
+  <section id="pane-quiz" class="tabpane">
+    <div class="card">
+      <h2>Can you spot the scam?</h2>
+      <p>Ten messages. Some are real scams targeting Filipino students, some are perfectly legit. Judge each one — ScamSense explains the answer.</p>
+      <div id="quizBox"></div>
+    </div>
+  </section>
+
+  <section id="pane-learn" class="tabpane">
+    <div class="card">
+      <h2>The 6 tricks scammers use on students</h2>
+      <ol class="tricks">
+        <li><b>Fake urgency</b> — "Your account will be closed in 24 hours!" They rush you so you act before you think. Real companies give you time.</li>
+        <li><b>Lookalike links</b> — gcash-secure.xyz is not GCash. Always check the domain, and open the official app instead of clicking.</li>
+        <li><b>Fee to claim</b> — a prize, scholarship or job that asks you to pay first is the scam itself. Real prizes never need a fee.</li>
+        <li><b>Stolen authority</b> — they pretend to be GCash, BDO, CHED, SSS or a courier. If it matters, verify inside the official app or hotline.</li>
+        <li><b>Password &amp; OTP theft</b> — no real bank or wallet ever asks for your password, OTP or MPIN. Anyone who does is a scammer.</li>
+        <li><b>Secrecy</b> — "Don't tell anyone." They don't want you to ask for advice, because advice would expose them.</li>
+      </ol>
+      <h2>How ScamSense works</h2>
+      <p>ScamSense is a small AI agent that runs entirely in your browser. It reads a message in five stages — extract links and numbers, inspect every link, scan the language for pressure patterns, match known scam archetypes, and score the risk 0–100. Every warning sign comes with the exact words that triggered it and a plain-language explanation. No servers, no tracking, no data ever leaves your device — which is the point: a scam detector should never ask you to paste your private messages into someone else's cloud.</p>
+      <p class="credit">Built for GenHacks 2026 · AI, Agentic Systems, Cybersecurity &amp; Dev Tools track · AI tools used: Muse (code), Meta AI voices (demo narration).</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>ScamSense is an educational tool. It catches common scam patterns, but no detector is perfect — when in doubt, verify through the official app or hotline, never through a link in the message.</p>
+</footer>
+
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
